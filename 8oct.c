@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+    int i=1;
+    while(i<11){
+        if (i%2==0){
+            
+            printf("%d\n",i);
+
+            
+        }
+        i++;
+    }                       //i++ for increment and i--  for decrement
+    return 0;
+}
